@@ -1,0 +1,83 @@
+\section{Virtual Work Method (Unit Load Method)}
+\subsection{General Form}
+The most general form of the virtual work method for calculating deflection $\delta$ at a point in a structure is given by:
+\[
+\delta = \int \dfrac{Mm}{EI} dx + \int \dfrac{Vv}{GA} dx + \int \dfrac{Nn}{EA} dx + \int \dfrac{Tt}{GJ} dx
+\]
+Where:
+\begin{itemize}
+    \item $M$, $V$, $N$, $T$ are the moment, shear, axial force, and torsion in the real structure under actual loads.
+    \item $m$, $v$, $n$, $t$ are the corresponding internal forces in the structure when a unit load is applied at the point and in the direction where deflection $\delta$ is to be calculated.
+    \item $E$ is Young's modulus, $G$ is shear modulus, $I$ is moment of inertia, $A$ is cross-sectional area, and $J$ is polar moment of inertia.
+    \item The integrals are taken over the length of the structure.
+\end{itemize}
+\subsection{Form for Beams}
+\label{subsec:beam form virtual work method}
+For most beam problems in structural analysis, We assume that bending is the dominant deformation mode, and shear, axial, and torsional effects are negligible. In such cases, the formula simplifies to:
+\[  \delta = \int \dfrac{Mm}{EI} dx \]
+Where $M$ and $m$ are the bending moments in the real and virtual structures, respectively, and $EI$ is the flexural rigidity of the beam.  This simplified formula is widely used for calculating deflections in beams under various loading conditions, as it captures the primary deformation mechanism while ignoring less significant effects.
+
+\subsection{Form for Trusses}
+For truss structures, which primarily deform due to axial forces, the virtual work method can be further simplified. In trusses, bending moments and shear forces are typically negligible, and the deformation is dominated by axial stretching or compression of the members. Therefore, the formula for calculating deflection at a point in a truss under a unit load can be expressed as:
+\[\delta = \int \dfrac{Nn}{EA} dx \]
+Where:
+\begin{itemize}
+    \item $N$ is the axial force in a member of the real structure.
+    \item $n$ is the axial force in the same member when a unit load is applied.
+    \item $E$ is Young's modulus and $A$ is the cross-sectional area of the member.
+\end{itemize}
+\subsection{Form for Shear Deformation}
+In cases where shear deformation is significant, such as in short beams or deep beams, the virtual work method can be adapted to account for shear effects. The formula for calculating deflection due to shear deformation is given by:
+\[ \delta = \int \dfrac{Vv}{GA} dx \]
+Where:
+\begin{itemize}
+    \item $V$ is the shear force in the real structure.
+    \item $v$ is the shear force in the virtual structure.
+    \item $G$ is the shear modulus and $A$ is the cross-sectional area.
+\end{itemize}
+
+\section{Moment Area Method}
+The \textbf{Moment-Area Method} is a powerful geometric techique for finding slopes (rotation)
+and deflection in beam and frames. It uses the \textbf{bendign moment diagram divided by flexuaral rigidity (M/EI diagram)} direclty. No need to integrate the differential equation twice like in the double-integral method. \\[2mm]
+It is especially used for:
+\begin{itemize}
+    \item Staically determinate beams (quick slope \& deflection)
+    \item Statically indeterminate structures
+    \item Cases with thermal gradients or varying EI
+\end{itemize}
+\subsection{Sign Convention}
+For the \textbf{Sign Convention} used here
+\begin{itemize}
+    \item $y$ (deflection) is positive downward.
+    \item Bending moment $M$ positve for sagging (tension at bottom fibres, compression at top)
+    \item Slope $\theta = \dfrac{dy}{dx}$ positve clockwise
+    \item $\dfrac{M}{EI}$ diagram is plotted positve downward
+    \item $x$ increases from  left to right.
+\end{itemize}
+Then curvature is \[ y ^{\prime \prime} = - \dfrac{M}{EI}, \quad y^{\prime} = \theta\]
+\subsection{Theorem 1 - Change in Slope}
+Firstly we start from
+\[\dfrac{d \theta}{dx} = - \dfrac{M}{EI}\Leftrightarrow \theta_B -  \theta_A = - \int_A^B \dfrac{M}{EI} dx\]
+And the term $\displaystyle \int_A^B \dfrac{M}{EI}$ is the area of the \(\dfrac{M}{EI}\) diagram between $A$ and $B$. \\[2mm]
+So
+\[\boxed{\theta_B - \theta_A = - \text{ Area under } \dfrac{M}{EI} \text{ between $A$ and $B$} }\]
+\subsubsection{Something to note about Area}
+Area is suppose to be the length multiply by something, when the diagram is simple: \\[2mm]
+For example if diagram is rectagular region \[\text{Area} = \left( \dfrac{M}{EI}\right) \times (B -  A)\]
+Important, it is \[\boxed{B -A}\]
+NOT $ A - B$, because integration is from $A \rightarrow B$.
+\subsection{Theorem 2 - deflection relative to tangent}
+It states :
+\begin{tcolorbox}[sharp corners,colback=white,colframe=pink!40]
+The deviation of point $B$ from the tangent drawn at $A$ equals negative the first moment of the $M/EI$ area about $B$.
+\end{tcolorbox}
+\noindent Exprss as in Mathmatically: \[\Delta_{B/A} = - \int_A^B \dfrac{M}{EI}(x_B - x) dx\]
+\subsubsection*{Expressed Using Centroid}
+Let: \[A_{AB} = \int_A^B \dfrac{M}{EI} dx\]
+Let $\bar{x}$ be centroid location mesured from $A$. Then distance from $B$ to centroid is: \[(B -A) - \bar{x}\]
+So: \[\boxed{\Delta_{B/A} = - A_{AB} \cdot ((B-A)-\bar{x})}\]
+This mean:
+\[\boxed{\text{Deviation} = - (\text{ Area }) \times (\text{ distance of centroid from } B)}\]
+\subsubsection*{Reason why Measured From $B$}
+Because: \[(x_B - x)\]
+Appears inside the integral. So we are taking moment of area about $B$. Tat is why centroid distance must be measured from $B$.

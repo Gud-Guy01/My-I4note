@@ -1,0 +1,221 @@
+\documentclass[12pt,a4paper]{report}
+\input{structure}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{titlesec}
+
+%example enivironment 
+
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems}
+
+\newtcolorbox[
+  auto counter,
+  number within=chapter
+]{example}[1][]{
+  colback=gray!5,
+  colframe=black,
+  title=Example~\thetcbcounter,
+  fonttitle=\bfseries,
+  #1
+}
+%..........
+\title{\huge Soil Mechanic}
+\author{HENG Bunleab}
+\date{\today}
+
+\begin{document}
+\thispagestyle{empty}
+
+\maketitle 
+\clearpage
+\pagenumbering{roman}
+\tableofcontents
+\listoffigures
+\listoftables
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\pagestyle{fancy}
+\fancyhf{} % clear default
+
+% headers
+\fancyhead[R]{\normalfont\scshape\thesection\quad\rightmark} % Right header
+
+\fancyfoot[C]{\thepage}
+
+% ignore chapter in header, use section only
+\renewcommand{\chaptermark}[1]{}
+\renewcommand{\sectionmark}[1]{\markright{#1}}
+\chapter{\Large Lesson Recap}  
+% \addcontentsline{toc}{chapter}{Lesson Recap}
+\clearpage
+\section{Classification and Physical Properties of Soils}
+\label{Classification and Physical Properties of Soils}
+\subsection{Introduction \& Key Definitions}
+\begin{itemize}
+    \item Soil mechanics is a branch of geotechnical engineering dealing with soil behavior.
+    \item Geotechnical engineering concerns engineering aspects related to the ground.
+    \item Soil = soft geological deposits from subsoil to bedrock; can be excavated by hand.
+    \item Agricultural vs. Engineering soil:
+    \begin{itemize}
+        \item \textbf{Topsoil}: organic, ≤500 mm thick.
+        \item \textbf{Hardpan}: cemented layer, difficult to excavate.
+        \item \textbf{Subsoil}: weathered zone below topsoil.
+    \end{itemize}
+\end{itemize}
+\subsubsection{Engineering Definitions \& Soil Types}
+Soils are classified as:
+\begin{enumerate}
+    \item \textbf{Granular} (cohesionless): sands, gravels – particles without strong bonds.
+    \item \textbf{Cohesive}: clays, silts – particles bound by clay minerals, exhibit plasticity.
+\end{enumerate}
+\subsubsection{Clay Soils}
+\begin{itemize}
+    \item Particles < 0.002 mm require chemical breakdown to form.
+    \item Clay minerals: Kaolinite, Illite, Montmorillonite.
+    \item Structure is sheet-like, with adsorbed water causing plasticity.
+\end{itemize}
+\subsubsection{Laboratory Classification of Soils}
+\begin{enumerate}[label=\alph*.]
+    \item Water Content $(w)$
+    $$w = \dfrac{W_w}{W_s}\times 100 \%$$
+    \begin{example}
+    Given :
+    \begin{itemize}
+        \item Mass of tin = 19.52 g
+        \item Mass of tin + wet soil = 48.27 g
+        \item Mass after drying = 42.31 g
+    \end{itemize}
+    $$w = \dfrac{48.27 - 42.31}{42.31 - 19.52}= 0.262\quad (26.2\%)$$
+    \end{example}
+    \item  Particle Size Distribution
+    \begin{itemize}
+        \item Sieve analysis for granular soils.
+        \item Effective size $D_{10}$
+ : diameter at 10 \% finer.
+        \item Uniformity coefficient 
+$C_u$ :
+$$C_u = \dfrac{D_{60}}{D_{10}}$$
+        \item $C_u < 4 \rightarrow \text{uniformly graded}$
+        \item $C_u > 4 \rightarrow \text{well or gap graded}$
+        \item Coefficient of gradation $C_c$ :
+        $$C_c = \dfrac{D_{30}^2}{D_{60} \times D_{10}}$$
+    \end{itemize}
+    \item  Consistency Limits (Atterberg Limits) \\[2mm]
+    For cohesive soils:
+    \begin{enumerate}[label=\arabic*.]
+        \item Liquid Limit $(LL \text{ or } w_L)$ - water content at liquid behavior.
+        \begin{itemize}
+            \item Determined by Casagrande cup (25 blows close 12.5 mm groove).
+            \item Or fall cone method (penetration 20 mm in 5 sec).
+        \end{itemize}
+        \item Plastic Limit ($PL \text{ or } w_p $)– water content at brittle failure.
+        \begin{itemize}
+            \item Determined by rolling thread until crumbling.
+        \end{itemize}
+        \item Plasticity Index ($PI$):
+        $$PI = LL - PL$$
+        \item Shrinkage Limit $(SL)$ – water content at minimum volume.
+    \item Activity $A$ (swelling potential):
+    $$A = \frac{PI}{\text{\% clay-size fraction}}$$
+    \item Liquidity Index $(LI)$ \& Consistency Index $(CI)$ : 
+    $$LI = \dfrac{w - PL}{PI}, \quad CI = \frac{LL - w}{PI}$$
+    \end{enumerate}
+    \item Plasticity Chart
+    \begin{itemize}
+        \item Plot $PI$ vs. $LL$ to classify fine-grained soils (Casagrande, 1932).
+        \item Used in Unified Soil Classification System (USCS).
+    \end{itemize}
+\end{enumerate}
+\subsubsection{Soil Classification Systems}
+\begin{enumerate}
+    \item AASHTO System (1929)
+    \begin{itemize}
+        \item For roads/highways.
+        \item Groups: A-1 (best) to A-7 (worst).
+        \item Uses Group Index $GI$:
+        $$GI=(F200
+ −35)[0.2+0.005(LL−40)]+0.01(F 
+200
+ −15)(PI−10)$$
+        \item $F_{200}
+  $= \%  passing No. 200 sieve.
+    \end{itemize}
+    \item  Unified Soil Classification System (USCS)
+    \begin{itemize}
+        \item Uses symbols: G, S, M, C, W, P, H, L, O.
+        \item Example: CL = clay with low plasticity.
+    \end{itemize}
+    \item British Soil Classification System (BSCS)
+    \begin{itemize}
+        \item Based on \% passing $63 \mu m$ sieve (35\% threshold fine/coarse).
+        \item Symbols: G, S, M, C, F, Pt.
+    \end{itemize}
+    \item USDA Textural Classification
+    \begin{itemize}
+        \item Based on sand-silt-clay percentages (textural triangle).
+    \end{itemize}
+\end{enumerate}
+\section*{Key Formulas \& Concepts from Section \ref{Classification and Physical Properties of Soils}}
+\addcontentsline{toc}{section}{Key Formulas \& Concepts from Section \ref{Classification and Physical Properties of Soils}}
+\begin{longtable}{lcr}
+\hline
+\color{blue}{Concept} & \color{blue}{Formula} & \color{blue}{Purpose} \\
+\hline
+Water content & $w = \dfrac{W_w}{Ws}$ & Moisture measure \\
+
+Void ratio (saturated) & $e = w \cdot G_s$ & Relates water to voids \\
+
+Uniformity coeff. & $C_u = \dfrac{D_{60}}{D_{10}}$ & Gradation uniformity \\
+
+Plasticity Index & $PI = LL - PL$ & Plastic range of soil \\
+Activity & $A = \dfrac{A}{\% clay}$ & Swelling potential \\
+\hline
+\caption{ Key Formulas and Concept of section \ref{Classification and Physical Properties of Soils}}
+\label{keyandconceptofClassification and Physical Properties of Soils}
+\end{longtable}
+%..........
+
+
+
+\chapter{\Large Formulas}
+\clearpage
+\section{Must Remember Formula}
+\begin{itemize}
+    \item Void radio,  $e = \dfrac{V_v}{V_s} = \dfrac{V_w + V_{a(air)}}{V_s}$
+    \item Porosity, $n = \dfrac{V_v}{V}$
+    \item Specific gravity, $G_s = \dfrac{\rho_s}{\rho_w}$
+\end{itemize}
+
+\section{Dry Humid \& Saturated}
+$$m = m_{s(solid)} + m_w + m_{air}$$
+$\begin{aligned}
+& \bullet \quad m_{d(dry)} &&= m_{s(solid)} , &\quad m_w =0, m_{air} = 0 \\
+& \bullet \quad m_{h(humit)} &&= m_s + m_w ,& \quad m_{air}= 0 \\
+& \bullet \quad m_{sat} &&= m_s + m_{w (sat)},& \quad m_{air} = 0
+\end{aligned}$
+$$\rho_i = \dfrac{m_i}{V}, \gamma_i = \dfrac{W_i}{V} \quad i = dry, humit, sat.$$
+
+\section{Solid water \& Air}
+$$V = V_{a(air)} + V_w + V_s = V_s + V_v, \quad (V_v = V_w + V_a)$$
+$
+\begin{aligned}
+& \bullet \quad \rho _s = \dfrac{m_s}{V_s} \\
+& \bullet \quad \rho _w = \dfrac{m_w}{V_w}
+\end{aligned}$
+
+\section{Degree of Saturated}
+\begin{equation}
+    S_r = \dfrac{V_{w}}{V_{v(void)}}
+\label{eq:saturatedfirst}
+\end{equation}
+$$V_w = \dfrac{m_w}{\rho_w}, \quad V_v = V - V_s = \dfrac{m_d}{\rho_d}- \dfrac{m_s}{\rho_s}$$
+\begin{align*}
+Sr = \dfrac{m_w/\rho_w}{m_d/\rho_d - m_s/\rho_s}=\dfrac{m_w}{\rho_w}
+\end{align*}
+\section{Some characteristic of soil}
+\begin{align*}
+& \gamma _d &&\longrightarrow \gamma _h \longrightarrow &&\gamma _{sat} \\
+& S_r=0 &&\underset{\gamma_t} {----\longrightarrow } &&S_r = 1
+\end{align*} 
+\end{document}

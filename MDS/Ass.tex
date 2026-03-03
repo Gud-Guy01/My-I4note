@@ -1,0 +1,42 @@
+\documentclass[12pt,a4paper]{report}
+\input{structure}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{titlesec}
+
+%example enivironment 
+
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems}
+
+\newtcolorbox[
+  auto counter,
+  number within=chapter
+]{example}[1][]{
+  colback=gray!5,
+  colframe=black,
+  title=Example~\thetcbcounter,
+  fonttitle=\bfseries,
+  #1
+}
+%..........
+\title{\huge Soil Mechanic}
+\author{HENG Bunleab}
+\date{\today}
+
+\begin{document}
+\thispagestyle{empty}
+\begin{tikzpicture}[overlay]
+    \node at (2,-2) {\includegraphics[width=0.25\textwidth]{génie civil.jpg}};
+    \node at (14,-2) {\includegraphics[width=0.25\textwidth]{logoitc - Copy.png}};
+\end{tikzpicture}
+\begin{center}
+\Huge Soil Mechanics \\
+\Huge Assignment TD
+\end{center}
+\vspace{3cm}
+\begin{flushleft}
+\Large Name: HENG Bunleab \\[2.5mm]
+ID: e20220848 \\[2.5mm]
+Group: I4-GCIA2
+\end{flushleft}
+\end{document}

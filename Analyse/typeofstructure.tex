@@ -1,0 +1,81 @@
+\section{Stable Vs Unstable Structures}
+\begin{multicols}{2}
+\noindent $\square$ \textbf{Stable Structure} \\[2mm]
+A structure is \textbf{stable} if it does not move or collapse when load are applied.\\
+It must:
+\begin{itemize}
+    \item Have enought support
+    \item Have proper support arrangement
+    \item Prevent rigid body motion (translateion $+$ rotaion)
+\end{itemize}
+\textbf{Example-Stable Beam} \\
+A simple support beam with:
+\begin{itemize}
+    \item 1 pin support (2 reactions)
+    \item 1 roller support (1 reaction)
+\end{itemize}
+Total reaction = 3 $\rightarrow$ stable in 2D
+
+\columnbreak
+\noindent $\square$ \textbf{Unstable Structure} \\[2mm]
+A structure is \textbf{unstable} if it can move without resisting loads. \\
+\textbf{Example - unstable Beam} \\
+If both support are rollers:
+\begin{itemize}
+    \item No horizontal
+    \item Beam can slide
+\end{itemize}
+\end{multicols}
+\section{Hypostatic, Isostatic, Hyperstatic}
+\subsection{Hypostatic (Under-constrained)}
+\begin{itemize}
+    \item Not enought reactions
+    \item Structure is unstable
+    \item Cannot solve equilibrium
+\end{itemize}
+It is equivalent to \textbf{unstable structure}. \\
+Example:
+\begin{itemize}
+    \item A beam with only one roller support
+\end{itemize}
+\subsection{Isostatic (Exactly constrained)}
+\begin{itemize}
+    \item Number of unknowns reactions $(\operatorname{NU})$ $=$ number of equilibrium equations $\operatorname{(NEE)}$
+    \item Can be solved using statics only
+\end{itemize}
+It is equivalent to \textbf{Statically Determinate}. \\
+Example: Simply supported beam (pin $+$ roller)
+\subsection{Hyperstatic (Over-constrained)}
+\begin{itemize}
+    \item More unknown reaction than equilibrium equation
+    \item Need compatibility equation
+    \item Requires deformation analysis
+\end{itemize}
+It is equivalent to \textbf{Statically Indeterminate} \\
+\textbf{Example-Fixed Beam}\\
+Each fixed support gives:
+\begin{itemize}
+    \item Horizontal reaction
+    \item Vertical reaction
+    \item Moment
+\end{itemize}
+So total unknowns $> 3$
+
+\section{Statically Determinate Vs Indeterminate}
+\begin{multicols}{2}
+\noindent $\square$ \textbf{Statically Determinate}
+\begin{itemize}
+    \item Can solve for reactions using only equilibrium:
+    \[
+    \sum{F_x} = \sum{F_y} = \sum{M} = 0
+    \]
+    \item No need for deformation info.
+\end{itemize}
+\columnbreak
+\noindent $\square$ \textbf{Statically Indeterminate}
+\begin{itemize}
+    \item More unknowns than equilibrium equations.
+    \item Need compatibility of deformations and material properties.
+\end{itemize}
+\end{multicols}
+

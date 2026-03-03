@@ -1,0 +1,38 @@
+%...existing code...
+% !TeX root = main-finiteelement.tex
+\documentclass[10pt,twoside,a4paper,openany]{book}
+
+% Load project structure if available; don't fail LaTeX if file is missing
+\input{../Structure4all.tex}
+\input{headerfooter-finiteelement.tex}
+
+%------------------------%
+%document DOCUMENT START
+%------------------------%
+\begin{document}
+% Include substructure file if present; otherwise continue without error
+\include{substructure-finiteelement}
+
+\chapter{Intro}
+\minitoc{}
+\clearpage
+\input{intro-finite.tex}
+\clearpage
+\chapter{ch2}
+\minitoc{}
+\clearpage
+
+
+
+\clearpage
+%referennces
+\renewcommand{\thechapter}{} % edit chapter numbering from here.
+\renewcommand{\bibname}{References}  % change Bibliography -> References globally
+\thispagestyle{empty}  % optional: remove headers/footers
+\begin{thebibliography}{9}
+\addcontentsline{toc}{chapter}{\fontsize{14}{0}\selectfont \textcolor{blue}{References}}
+\setlength{\itemsep}{0pt}  % reduce spacing if needed
+\bibitem{Kenneth}Kenneth Derucher et al, \textit{Static Analysis of Determinate and Indeterminate Structures.}
+\end{thebibliography}
+\end{document}
+%...existing code...

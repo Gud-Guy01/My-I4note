@@ -1,0 +1,70 @@
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {1}Course}{1}{chapter.1}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1}Introduction}{2}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1}{\khmerfont រចនាសម្ព័ន្ធពីបេតុងអាមេ}}{2}{subsection.1.1.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.2}{\khmerfont ការប្រមូលបន្ទុក}}{2}{subsection.1.1.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {2}{\khmerfont លក្ខណៈនៃបេតុងអារម៉េ}}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {2.1}Creep}{2}{subsection.1.2.1}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {2}Lecture Note}{3}{chapter.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\fontsize {14}{0}\selectfont \textcolor {blue}{References}}{4}{chapter*.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}

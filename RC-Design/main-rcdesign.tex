@@ -1,0 +1,40 @@
+%...existing code...
+% !TeX root = main-rcdesign.tex
+\documentclass[10pt,twoside,a4paper,openany]{book}
+
+% Load project structure if available; don't fail LaTeX if file is missing
+\input{../Structure4all.tex}
+\input{headerfooter-rcdesign.tex}
+
+%------------------------%
+%document DOCUMENT START
+%------------------------%
+\begin{document}
+% Include substructure file if present; otherwise continue without error
+\include{substructure-rcdesign}
+
+\chapter{Course}
+\minitoc{}
+\clearpage
+\input{course-rc.tex}
+
+\clearpage
+\chapter{Lecture Note}
+\minitoc{}
+\clearpage
+
+
+
+\clearpage
+%referennces
+\renewcommand{\thechapter}{} % edit chapter numbering from here.
+\renewcommand{\bibname}{References}  % change Bibliography -> References globally
+\thispagestyle{empty}  % optional: remove headers/footers
+\begin{thebibliography}{9}
+\addcontentsline{toc}{chapter}{\fontsize{14}{0}\selectfont \textcolor{blue}{References}}
+\setlength{\itemsep}{0pt}  % reduce spacing if needed
+\bibitem{ref1}Bunly. (n.d.).\begin{khmer}ការសិក្សាគណនាមុខកាត់បេតុងពង្រឹងដោយដែក\end{khmer} – Reinforced concrete design in Khmer [PDF]. Scribd. https://www.scribd.com/document/658997819/{\khmerfont ការសិក្សាគណនាមុខកាត់បេតុងពង្រឹងដោយដែក}-Reinforced-concrete-khmer
+\bibitem{ref2}{\khmerfont លឹម សុវណ្ណវិចិត្រ។} (n.d.){\khmerfont ។ បេតុង អារមេ} ACI 318M-14 {\khmerfont រូបមន្តនិងកំណែរលំហាត់} [{\khmerfont ឯកសារ} PDF]។ Scribd។ https://www.scribd.com/document/408306881/RC-ACI-318-14-2018-Khmer-Version
+\end{thebibliography}
+\end{document}
+%...existing code...

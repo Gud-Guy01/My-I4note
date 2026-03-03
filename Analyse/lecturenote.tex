@@ -1,0 +1,805 @@
+\section{Week1}
+\begin{flushleft}
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+%uncomment if require: \path (0,300); %set diagram left start at 0, and has height of 300
+
+%Shape: Rectangle [id:dp6901598255988152]
+\draw   (147,15) -- (243.35,15) -- (243.35,17.35) -- (147,17.35) -- cycle ;
+%Shape: Triangle [id:dp49043093954194317]
+\draw   (147,17.35) -- (150.19,24.37) -- (143.81,24.37) -- cycle ;
+%Shape: Rectangle [id:dp8427120506989764]
+\draw   (147.67,56) -- (244.01,56) -- (244.01,58.35) -- (147.67,58.35) -- cycle ;
+%Shape: Triangle [id:dp2692778281635162]
+\draw   (147.67,58.35) -- (150.86,65.37) -- (144.47,65.37) -- cycle ;
+%Shape: Circle [id:dp14136872394940503]
+\draw   (239.51,61.85) .. controls (239.51,59.92) and (241.08,58.35) .. (243.01,58.35) .. controls (244.95,58.35) and (246.51,59.92) .. (246.51,61.85) .. controls (246.51,63.79) and (244.95,65.35) .. (243.01,65.35) .. controls (241.08,65.35) and (239.51,63.79) .. (239.51,61.85) -- cycle ;
+%Shape: Rectangle [id:dp7248300996244246]
+\draw   (147.67,94) -- (244.01,94) -- (244.01,96.35) -- (147.67,96.35) -- cycle ;
+%Shape: Triangle [id:dp27513809618958374]
+\draw   (147.67,96.35) -- (150.86,103.37) -- (144.47,103.37) -- cycle ;
+%Straight Lines [id:da43829459704995033]
+\draw    (244.01,87.52) -- (244.01,103.19) ;
+%Straight Lines [id:da27657126187032344]
+\draw    (244.01,87.52) -- (254.89,87.52) ;
+%Straight Lines [id:da7547397075099262]
+\draw    (244.01,103.19) -- (254.89,103.19) ;
+%Straight Lines [id:da8815509224010523]
+\draw    (244.26,95.6) -- (255.14,95.6) ;
+%Straight Lines [id:da32088378988429234]
+\draw    (244.01,91.19) -- (254.89,91.19) ;
+%Straight Lines [id:da3163951502782588]
+\draw    (244.01,99.52) -- (254.89,99.52) ;
+
+
+%Straight Lines [id:da4914280973764509]
+\draw    (58.83,29.37) -- (341.63,29.37) ;
+%Straight Lines [id:da7850627387564736]
+\draw    (59.23,68) -- (341.63,68) ;
+%Straight Lines [id:da8948500725280331]
+\draw    (59.63,116.9) -- (340.83,116.9) ;
+%Straight Lines [id:da5545780145873961]
+\draw    (124.14,1) -- (124.14,139.83) ;
+%Straight Lines [id:da45559064122534654]
+\draw    (271.01,1) -- (271.01,139.83) ;
+
+
+% Text Node
+\draw (275.74,92.8) node [anchor=north west][inner sep=0.75pt]  [font=\scriptsize] [align=left] {statically indeterminate};
+% Text Node
+\draw (60.14,92.8) node [anchor=north west][inner sep=0.75pt]  [font=\large] [align=left] {{\tiny Hyperstatique}};
+% Text Node
+\draw (276.14,44) node [anchor=north west][inner sep=0.75pt]  [font=\scriptsize] [align=left] {statically determinate};
+% Text Node
+\draw (60.14,44) node [anchor=north west][inner sep=0.75pt]  [font=\large] [align=left] {{\tiny Isostatique}};
+% Text Node
+\draw (275.74,10) node [anchor=north west][inner sep=0.75pt]  [font=\scriptsize] [align=left] {unstable};
+% Text Node
+\draw (60.14,10) node [anchor=north west][inner sep=0.75pt]  [font=\large] [align=left] {{\tiny Hypostatique}};
+
+
+\end{tikzpicture}
+\end{flushleft}
+$\operatorname{NU}$ : Number of unknown \\[2mm]
+$\operatorname{NEE}$ : Number of equilibrium equation \\[2mm]
+$\operatorname{NU} <\operatorname{NEE}$ : \enquote{Unstable} \\[2mm]
+$\operatorname{NU} = \operatorname{NEE}$ : Statically determinate \\[2mm]
+$\operatorname{NU} > \operatorname{NEE}$ : Statically indeterminate \\[2mm]
+Degree of indeterminacy/redundancy $\operatorname{DR}= \operatorname{NU} - \operatorname{NEE}$
+\begin{example}{Determine Reaction at $B$}{ex1}
+
+
+
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+%uncomment if require: \path (0,300); %set diagram left start at 0, and has height of 300
+
+
+%Straight Lines [id:da7630513159240979]
+\draw    (107.5,74.5) -- (241.7,74.5) ;
+%Straight Lines [id:da43145783665160853]
+\draw    (107.5,65.5) -- (107.5,83.97) ;
+%Straight Lines [id:da843739187144483]
+\draw    (107.5,65.5) -- (99.2,68.97) ;
+%Straight Lines [id:da4356726361668197]
+\draw    (107.5,74.5) -- (99.2,77.97) ;
+%Straight Lines [id:da9089221838716596]
+\draw    (107.5,83) -- (99.2,86.47) ;
+%Shape: Circle [id:dp5808373735015882]
+\draw   (236.95,79.25) .. controls (236.95,76.63) and (239.08,74.5) .. (241.7,74.5) .. controls (244.32,74.5) and (246.45,76.63) .. (246.45,79.25) .. controls (246.45,81.87) and (244.32,83.99) .. (241.7,83.99) .. controls (239.08,83.99) and (236.95,81.87) .. (236.95,79.25) -- cycle ;
+%Straight Lines [id:da45267089766277757]
+\draw    (107.5,54.29) -- (241.7,54.29) ;
+%Straight Lines [id:da889409437420469]
+\draw    (107.5,53.63) -- (107.5,72.5) ;
+\draw [shift={(107.5,74.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da5382921773416771]
+\draw    (132.83,53.63) -- (132.83,72.5) ;
+\draw [shift={(132.83,74.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da8337152328283909]
+\draw    (161.17,54.29) -- (161.17,73.17) ;
+\draw [shift={(161.17,75.17)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da28389983609412706]
+\draw    (189.17,53.63) -- (189.17,72.5) ;
+\draw [shift={(189.17,74.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da09614546223272702]
+\draw    (241.7,54.29) -- (241.7,73.17) ;
+\draw [shift={(241.7,75.17)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da22785175327393314]
+\draw    (219.17,53.63) -- (219.17,72.5) ;
+\draw [shift={(219.17,74.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da8504573303654852]
+\draw  [dash pattern={on 4.5pt off 4.5pt}]  (107.5,74.5) -- (107.5,114) ;
+%Straight Lines [id:da6965491627496656]
+\draw  [dash pattern={on 4.5pt off 4.5pt}]  (241.7,74.5) -- (241.7,114) ;
+%Straight Lines [id:da18719541231428394]
+\draw    (99.68,104) -- (249.18,104) ;
+%Straight Lines [id:da24213319026014235]
+\draw    (111.86,96.71) -- (106.28,106.36) -- (104.36,109.68) ;
+%Straight Lines [id:da0960745744627669]
+\draw    (245.7,97.85) -- (240.12,107.5) -- (238.2,110.82) ;
+
+% Text Node
+\draw (98.5,31.29) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (165.6,31.29) node [anchor=north west][inner sep=0.75pt]    {$w$};
+% Text Node
+\draw (232.7,31.29) node [anchor=north west][inner sep=0.75pt]    {$B$};
+% Text Node
+\draw (163.07,83.06) node [anchor=north west][inner sep=0.75pt]    {$l$};
+% Text Node
+\draw (263.91,62.29) node [anchor=north west][inner sep=0.75pt]    {$EI=constant$};
+
+
+\end{tikzpicture}
+\end{example}
+\begin{solution}{Solution Ex.\ref{exa:ex1}}{}
+We see that the beam support by a Fixed support at $A$ and a roller at $B$. So the number of unknown reaction is: $4 > \operatorname{NEE} = 3$.
+So to solve for the reaction at $B$, we need to consider the deformation of the beam and use compatibility equation. We can find the deflection at $B$ and set it to zero (since roller support cannot have vertical deflection).
+\begin{multicols}{2}
+
+
+
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+%uncomment if require: \path (0,560); %set diagram left start at 0, and has height of 560
+
+%Straight Lines [id:da7630513159240979]
+\draw    (107.5,74.5) -- (241.7,74.5) ;
+%Straight Lines [id:da43145783665160853]
+\draw    (107.5,65.5) -- (107.5,83.97) ;
+%Straight Lines [id:da843739187144483]
+\draw    (107.5,65.5) -- (99.2,68.97) ;
+%Straight Lines [id:da4356726361668197]
+\draw    (107.5,74.5) -- (99.2,77.97) ;
+%Straight Lines [id:da9089221838716596]
+\draw    (107.5,83) -- (99.2,86.47) ;
+%Shape: Circle [id:dp5808373735015882]
+\draw   (236.95,79.25) .. controls (236.95,76.63) and (239.08,74.5) .. (241.7,74.5) .. controls (244.32,74.5) and (246.45,76.63) .. (246.45,79.25) .. controls (246.45,81.87) and (244.32,83.99) .. (241.7,83.99) .. controls (239.08,83.99) and (236.95,81.87) .. (236.95,79.25) -- cycle ;
+%Straight Lines [id:da45267089766277757]
+\draw    (107.5,54.29) -- (241.7,54.29) ;
+%Straight Lines [id:da889409437420469]
+\draw    (107.5,53.63) -- (107.5,72.5) ;
+\draw [shift={(107.5,74.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da5382921773416771]
+\draw    (132.83,53.63) -- (132.83,72.5) ;
+\draw [shift={(132.83,74.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da8337152328283909]
+\draw    (161.17,54.29) -- (161.17,73.17) ;
+\draw [shift={(161.17,75.17)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da28389983609412706]
+\draw    (189.17,53.63) -- (189.17,72.5) ;
+\draw [shift={(189.17,74.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da09614546223272702]
+\draw    (241.7,54.29) -- (241.7,73.17) ;
+\draw [shift={(241.7,75.17)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da22785175327393314]
+\draw    (219.17,53.63) -- (219.17,72.5) ;
+\draw [shift={(219.17,74.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da8504573303654852]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (107.5,74.5) -- (107.5,114) ;
+%Straight Lines [id:da6965491627496656]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (241.7,74.5) -- (241.7,114) ;
+%Straight Lines [id:da18719541231428394]
+\draw    (99.68,104) -- (249.18,104) ;
+%Straight Lines [id:da24213319026014235]
+\draw    (111.86,96.71) -- (106.28,106.36) -- (104.36,109.68) ;
+%Straight Lines [id:da0960745744627669]
+\draw    (245.7,97.85) -- (240.12,107.5) -- (238.2,110.82) ;
+%Straight Lines [id:da04050975533563905]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (107.5,120.58) -- (107.5,77.17) ;
+\draw [shift={(107.5,75.17)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da818174205262377]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (241.83,120.58) -- (241.83,77.17) ;
+\draw [shift={(241.83,75.17)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7321543494587529]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (107.5,75.17) -- (107.5,114.67) ;
+%Straight Lines [id:da3787862643424351]
+\draw [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ]   (63.33,75.17) -- (105.5,75.17) ;
+\draw [shift={(107.5,75.17)}, rotate = 180] [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da2707107152238115]
+\draw    (108.5,195.5) -- (242.7,195.5) ;
+%Straight Lines [id:da5540435248063644]
+\draw    (108.5,186.5) -- (108.5,204.97) ;
+%Straight Lines [id:da8320967627147388]
+\draw    (108.5,186.5) -- (100.2,189.97) ;
+%Straight Lines [id:da9797437731864801]
+\draw    (108.5,195.5) -- (100.2,198.97) ;
+%Straight Lines [id:da5961793005461687]
+\draw    (108.5,204) -- (100.2,207.47) ;
+%Shape: Circle [id:dp7670270090228197]
+\draw   (237.95,200.25) .. controls (237.95,197.63) and (240.08,195.5) .. (242.7,195.5) .. controls (245.32,195.5) and (247.45,197.63) .. (247.45,200.25) .. controls (247.45,202.87) and (245.32,204.99) .. (242.7,204.99) .. controls (240.08,204.99) and (237.95,202.87) .. (237.95,200.25) -- cycle ;
+%Straight Lines [id:da581606999579694]
+\draw    (108.5,175.29) -- (242.7,175.29) ;
+%Straight Lines [id:da8213627308356537]
+\draw    (108.5,174.63) -- (108.5,193.5) ;
+\draw [shift={(108.5,195.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da41034474007736566]
+\draw    (133.83,174.63) -- (133.83,193.5) ;
+\draw [shift={(133.83,195.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da9435445756017158]
+\draw    (162.17,175.29) -- (162.17,194.17) ;
+\draw [shift={(162.17,196.17)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da014316857758391088]
+\draw    (190.17,174.63) -- (190.17,193.5) ;
+\draw [shift={(190.17,195.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da18719731029354947]
+\draw    (242.7,175.29) -- (242.7,194.17) ;
+\draw [shift={(242.7,196.17)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7895205627360834]
+\draw    (220.17,174.63) -- (220.17,193.5) ;
+\draw [shift={(220.17,195.5)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7901276721756281]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (108.5,195.5) -- (108.5,235) ;
+%Straight Lines [id:da11086493726466407]
+\draw    (112.86,217.71) -- (107.28,227.36) -- (105.36,230.68) ;
+%Straight Lines [id:da5183534415179618]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (108.5,241.58) -- (108.5,198.17) ;
+\draw [shift={(108.5,196.17)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da508062857402917]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (108.5,196.17) -- (108.5,235.67) ;
+%Straight Lines [id:da13147302853190457]
+\draw [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ]   (64.33,196.17) -- (106.5,196.17) ;
+\draw [shift={(108.5,196.17)}, rotate = 180] [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Curve Lines [id:da47215329650290283]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 255; green, 255; blue, 255 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (107.5,195.73) .. controls (191.51,196.27) and (234.84,227.6) .. (242.7,231.6) ;
+%Straight Lines [id:da4677699488765711]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ]   (242.7,197.98) -- (242.7,229.6) ;
+\draw [shift={(242.7,231.6)}, rotate = 270] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+\draw [shift={(242.7,195.98)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da8770882629678938]
+\draw    (107.5,309.5) -- (241.7,309.5) ;
+%Straight Lines [id:da3252949760639976]
+\draw    (107.5,300.5) -- (107.5,318.97) ;
+%Straight Lines [id:da6728751773114342]
+\draw    (107.5,300.5) -- (99.2,303.97) ;
+%Straight Lines [id:da08659604322741654]
+\draw    (107.5,309.5) -- (99.2,312.97) ;
+%Straight Lines [id:da8358567597189214]
+\draw    (107.5,318) -- (99.2,321.47) ;
+%Shape: Circle [id:dp49991378178187884]
+\draw   (236.95,314.25) .. controls (236.95,311.63) and (239.08,309.5) .. (241.7,309.5) .. controls (244.32,309.5) and (246.45,311.63) .. (246.45,314.25) .. controls (246.45,316.87) and (244.32,318.99) .. (241.7,318.99) .. controls (239.08,318.99) and (236.95,316.87) .. (236.95,314.25) -- cycle ;
+%Straight Lines [id:da29776332973139386]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (107.5,309.5) -- (107.5,349) ;
+%Straight Lines [id:da295166437533942]
+\draw    (111.86,331.71) -- (106.28,341.36) -- (104.36,344.68) ;
+%Straight Lines [id:da3572652768926785]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (107.5,355.58) -- (107.5,312.17) ;
+\draw [shift={(107.5,310.17)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da674972308310776]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (107.5,310.17) -- (107.5,349.67) ;
+%Straight Lines [id:da9920959070389525]
+\draw [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ]   (63.33,310.17) -- (105.5,310.17) ;
+\draw [shift={(107.5,310.17)}, rotate = 180] [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Shape: Boxed Bezier Curve [id:dp36715766662400917]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 255; green, 255; blue, 255 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (242.7,277.81) .. controls (168.19,316.66) and (114.62,309.56) .. (105.73,309.75) ;
+%Straight Lines [id:da4452279448750065]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ]   (242.7,280.18) -- (242.7,307.75) ;
+\draw [shift={(242.7,309.75)}, rotate = 270] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+\draw [shift={(242.7,278.18)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7075873661209645]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (242.7,355.16) -- (242.7,311.75) ;
+\draw [shift={(242.7,309.75)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+
+% Text Node
+\draw (98.5,34.29) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (232.7,34.29) node [anchor=north west][inner sep=0.75pt]    {$B$};
+% Text Node
+\draw (163.07,83.06) node [anchor=north west][inner sep=0.75pt]    {$l$};
+% Text Node
+\draw (163.7,34.29) node [anchor=north west][inner sep=0.75pt]    {$w$};
+% Text Node
+\draw (108.5,103.08) node [anchor=north west][inner sep=0.75pt]    {$R_{1}$};
+% Text Node
+\draw (241.5,103.08) node [anchor=north west][inner sep=0.75pt]    {$R_{B}$};
+% Text Node
+\draw (69.5,50.58) node [anchor=north west][inner sep=0.75pt]    {$R_{2}$};
+% Text Node
+\draw (99.5,155.29) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (233.7,155.29) node [anchor=north west][inner sep=0.75pt]    {$B$};
+% Text Node
+\draw (164.7,155.29) node [anchor=north west][inner sep=0.75pt]    {$w$};
+% Text Node
+\draw (109.5,224.08) node [anchor=north west][inner sep=0.75pt]    {$R_{1}$};
+% Text Node
+\draw (70.5,171.58) node [anchor=north west][inner sep=0.75pt]    {$R_{2}$};
+% Text Node
+\draw (250.45,200.25) node [anchor=north west][inner sep=0.75pt]    {$\Delta '_{B}$};
+% Text Node
+\draw (98.5,283.29) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (232.7,283.29) node [anchor=north west][inner sep=0.75pt]    {$B$};
+% Text Node
+\draw (108.5,338.08) node [anchor=north west][inner sep=0.75pt]    {$R_{1}$};
+% Text Node
+\draw (69.5,285.58) node [anchor=north west][inner sep=0.75pt]    {$R_{2}$};
+% Text Node
+\draw (250.37,280.63) node [anchor=north west][inner sep=0.75pt]    {$\Delta "_{B}$};
+% Text Node
+\draw  [fill={rgb, 255:red, 155; green, 155; blue, 155 }  ,fill opacity=1 ]  (171.8, 136.26) circle [x radius= 17.1, y radius= 17.1]   ;
+\draw (171.8,122.76) node [anchor=west] [inner sep=0.75pt]  [rotate=-90]  {$=$};
+% Text Node
+\draw  [fill={rgb, 255:red, 155; green, 155; blue, 155 }  ,fill opacity=1 ]  (176.13, 243.77) circle [x radius= 13.2, y radius= 13.2]   ;
+\draw (176.13,243.77) node  [rotate=-90]  {$+$};
+% Text Node
+\draw    (296.7, 182.2) circle [x radius= 13.2, y radius= 13.2]   ;
+\draw (288.7,192.7) node [anchor=south west] [inner sep=0.75pt]    {$I$};
+% Text Node
+\draw    (299.85, 292.9) circle [x radius= 13.2, y radius= 13.2]   ;
+\draw (299.85,292.9) node    {$II$};
+% Text Node
+\draw (250.5,319.83) node [anchor=north west][inner sep=0.75pt]    {$R_{B}$};
+
+
+\end{tikzpicture}
+\columnbreak
+
+Then we have \( \Delta_B = \Delta^{\prime}_B + \Delta^{\prime \prime}_B = 0 \).
+We may see that $\Delta^{\prime}_B = f(w)$ and $\Delta^{\prime \prime}_B = f(R_B)$. Then it suppose to be
+\[
+f(w) + f(R_B) = 0
+\]
+Thus $R_B$ will be able to find.\\[2mm]
+\textbf{$\square$ Determine $\Delta^{\prime}_B$} \\[2mm]
+So we will study structure $(I)$. \\[2mm]
+\textbf{\textcolor{red}{Reaction Force}} \\[2mm]
+$\sum F_y = 0 : $
+\[
+R_1 = wl
+\]
+$\sum F_x = 0 :$
+\[
+R_2 = 0
+\]
+\end{multicols}
+\textbf{\textcolor{red}{Shear Force $V$}} \\[2mm]
+For $0 \leq x \leq l$ : $w = - \dfrac{dV}{dx} \Leftrightarrow dV = - w dx$
+\[
+\Rightarrow \int dV = -\int w dx = - wx + c_1
+\]
+At $x = 0 , V(0) = R_1$, Then
+\[
+c_1 = wl \Rightarrow V(x) = - wx +wl
+\]
+\textbf{\textcolor{red}{Moment $M$}} \\[2mm]
+For $0 \leq x\leq l$ : $V = \dfrac{dM}{dx} \Leftrightarrow dM = V dx$
+\[
+\int dM = \int V dx \Leftrightarrow M(x) = \int (-wx + wl)dx = -\dfrac{w}{2}
+x^2 + wlx + c_2\]
+At $x = l , M(l) = 0$, Then
+\[
+c_2 = \dfrac{w}{2}l^2 - wl^2 = -\dfrac{w}{2}l^2 \Rightarrow M(x) = -\dfrac{w}{2}x^2 + wlx - \dfrac{w}{2}l^2
+\]
+\textbf{\textcolor{red}{Diagram}} \\[2mm]
+
+
+
+
+
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+%uncomment if require: \path (0,427); %set diagram left start at 0, and has height of 427
+
+%Straight Lines [id:da19447347950102611]
+\draw    (126.5,81.73) -- (260.7,81.73) ;
+%Straight Lines [id:da09007433113780094]
+\draw    (126.5,72.73) -- (126.5,91.2) ;
+%Straight Lines [id:da6881883485310064]
+\draw    (126.5,72.73) -- (118.2,76.2) ;
+%Straight Lines [id:da8852527395385875]
+\draw    (126.5,81.73) -- (118.2,85.2) ;
+%Straight Lines [id:da8829925133153059]
+\draw    (126.5,90.23) -- (118.2,93.7) ;
+%Shape: Circle [id:dp7978501596154052]
+\draw   (255.95,86.48) .. controls (255.95,83.86) and (258.08,81.73) .. (260.7,81.73) .. controls (263.32,81.73) and (265.45,83.86) .. (265.45,86.48) .. controls (265.45,89.1) and (263.32,91.23) .. (260.7,91.23) .. controls (258.08,91.23) and (255.95,89.1) .. (255.95,86.48) -- cycle ;
+%Straight Lines [id:da062158157021206084]
+\draw    (126.5,61.53) -- (260.7,61.53) ;
+%Straight Lines [id:da29236437045840313]
+\draw    (126.5,60.86) -- (126.5,79.73) ;
+\draw [shift={(126.5,81.73)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7385110247998492]
+\draw    (151.83,60.86) -- (151.83,79.73) ;
+\draw [shift={(151.83,81.73)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da6052493195221279]
+\draw    (180.17,61.53) -- (180.17,80.4) ;
+\draw [shift={(180.17,82.4)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da33688873402520103]
+\draw    (208.17,60.86) -- (208.17,79.73) ;
+\draw [shift={(208.17,81.73)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7587610524844102]
+\draw    (260.7,61.53) -- (260.7,80.4) ;
+\draw [shift={(260.7,82.4)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da06185231524718082]
+\draw    (238.17,60.86) -- (238.17,79.73) ;
+\draw [shift={(238.17,81.73)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da35972438073833235]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (126.5,81.73) -- (126.5,121.23) ;
+%Straight Lines [id:da05480578833737115]
+\draw    (130.86,103.94) -- (125.28,113.59) -- (123.36,116.91) ;
+%Straight Lines [id:da6925848725589553]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (126.5,127.81) -- (126.5,84.4) ;
+\draw [shift={(126.5,82.4)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7615696646672145]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (126.5,82.4) -- (126.5,121.9) ;
+%Straight Lines [id:da40174706783750347]
+\draw [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ]   (82.33,82.4) -- (124.5,82.4) ;
+\draw [shift={(126.5,82.4)}, rotate = 180] [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Curve Lines [id:da09489649247840959]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 255; green, 255; blue, 255 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (125.5,81.97) .. controls (209.51,82.5) and (252.84,113.83) .. (260.7,117.83) ;
+%Straight Lines [id:da7961862285751151]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ]   (260.7,84.21) -- (260.7,115.83) ;
+\draw [shift={(260.7,117.83)}, rotate = 270] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+\draw [shift={(260.7,82.21)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da9170191097487072]
+\draw    (105.96,213) -- (317.29,213) ;
+\draw [shift={(319.29,213)}, rotate = 180] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-4.9) .. controls (6.95,-2.3) and (3.31,-0.67) .. (0,0) .. controls (3.31,0.67) and (6.95,2.3) .. (10.93,4.9)   ;
+%Straight Lines [id:da17512804674477023]
+\draw    (126.5,221.1) -- (126.5,146) ;
+\draw [shift={(126.5,144)}, rotate = 90] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da2854645954141316]
+\draw    (126.5,170.67) -- (260.7,213) ;
+%Straight Lines [id:da007204013521516006]
+\draw    (105.96,297.57) -- (317.29,297.57) ;
+\draw [shift={(319.29,297.57)}, rotate = 180] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-4.9) .. controls (6.95,-2.3) and (3.31,-0.67) .. (0,0) .. controls (3.31,0.67) and (6.95,2.3) .. (10.93,4.9)   ;
+%Straight Lines [id:da20685971502456957]
+\draw    (126.5,237.23) -- (126.5,325.23) ;
+\draw [shift={(126.5,327.23)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Curve Lines [id:da12009633818154797]
+\draw    (126.5,255.23) .. controls (180.13,282.78) and (202.6,289.23) .. (260.7,297.57) ;
+%Straight Lines [id:da34844883188254294]
+\draw  [dash pattern={on 4.5pt off 4.5pt}]  (126.5,83) -- (126.5,356.75) ;
+%Straight Lines [id:da5211896960999264]
+\draw  [dash pattern={on 4.5pt off 4.5pt}]  (260.7,80) -- (260.7,353.75) ;
+
+% Text Node
+\draw (119.5,41.93) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (253.7,41.93) node [anchor=north west][inner sep=0.75pt]    {$B$};
+% Text Node
+\draw (184.7,41.93) node [anchor=north west][inner sep=0.75pt]    {$w$};
+% Text Node
+\draw (129.5,113.71) node [anchor=north west][inner sep=0.75pt]    {$R_{1}$};
+% Text Node
+\draw (90.5,61.21) node [anchor=north west][inner sep=0.75pt]    {$R_{2}$};
+% Text Node
+\draw (270.45,89.88) node [anchor=north west][inner sep=0.75pt]    {$\Delta '_{B}$};
+% Text Node
+\draw    (314.7, 68.43) circle [x radius= 13.2, y radius= 13.2]   ;
+\draw (308.7,75.53) node [anchor=south west] [inner sep=0.75pt]    {$I$};
+% Text Node
+\draw (103.5,163.57) node [anchor=north west][inner sep=0.75pt]    {$wl$};
+% Text Node
+\draw (105.5,136.23) node [anchor=north west][inner sep=0.75pt]    {$V$};
+% Text Node
+\draw (324.83,199.57) node [anchor=north west][inner sep=0.75pt]    {$x$};
+% Text Node
+\draw (160.17,188.9) node [anchor=north west][inner sep=0.75pt]    {$+$};
+% Text Node
+\draw (73.5,240.13) node [anchor=north west][inner sep=0.75pt]    {$-wl/2$};
+% Text Node
+\draw (105.5,326.8) node [anchor=north west][inner sep=0.75pt]    {$M$};
+% Text Node
+\draw (324.83,284.13) node [anchor=north west][inner sep=0.75pt]    {$x$};
+% Text Node
+\draw (160.17,280.47) node [anchor=north west][inner sep=0.75pt]    {$-$};
+
+
+\end{tikzpicture}
+
+And we want to determine displacement by using Unit load Method.\\[2mm]
+Apply unit load at point $B$ .\\[2mm]
+\begin{multicols}{2}
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+%uncomment if require: \path (0,408); %set diagram left start at 0, and has height of 408
+
+%Straight Lines [id:da04259922529903781]
+\draw    (146.5,46.98) -- (280.7,46.98) ;
+%Straight Lines [id:da6975538990657233]
+\draw    (146.5,37.98) -- (146.5,56.45) ;
+%Straight Lines [id:da15267877579603806]
+\draw    (146.5,37.98) -- (138.2,41.45) ;
+%Straight Lines [id:da1914161725778758]
+\draw    (146.5,46.98) -- (138.2,50.45) ;
+%Straight Lines [id:da7838310912499175]
+\draw    (146.5,55.48) -- (138.2,58.95) ;
+%Shape: Circle [id:dp09011476642008809]
+\draw   (275.95,51.73) .. controls (275.95,49.11) and (278.08,46.98) .. (280.7,46.98) .. controls (283.32,46.98) and (285.45,49.11) .. (285.45,51.73) .. controls (285.45,54.35) and (283.32,56.48) .. (280.7,56.48) .. controls (278.08,56.48) and (275.95,54.35) .. (275.95,51.73) -- cycle ;
+%Straight Lines [id:da5956183321345403]
+\draw [color={rgb, 255:red, 31; green, 45; blue, 235 }  ,draw opacity=1 ]   (280.7,26.78) -- (280.7,45.65) ;
+\draw [shift={(280.7,47.65)}, rotate = 270] [color={rgb, 255:red, 31; green, 45; blue, 235 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da35085999489636177]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (146.5,46.98) -- (146.5,86.48) ;
+%Straight Lines [id:da7356414932713253]
+\draw    (150.86,69.19) -- (145.28,78.84) -- (143.36,82.16) ;
+%Straight Lines [id:da9496350812979925]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (146.5,93.06) -- (146.5,49.65) ;
+\draw [shift={(146.5,47.65)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da31276033762094535]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (146.5,47.65) -- (146.5,87.15) ;
+%Straight Lines [id:da3976743329068545]
+\draw [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ]   (102.33,47.65) -- (144.5,47.65) ;
+\draw [shift={(146.5,47.65)}, rotate = 180] [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da11999839821434011]
+\draw    (125.96,178.25) -- (337.29,178.25) ;
+\draw [shift={(339.29,178.25)}, rotate = 180] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-4.9) .. controls (6.95,-2.3) and (3.31,-0.67) .. (0,0) .. controls (3.31,0.67) and (6.95,2.3) .. (10.93,4.9)   ;
+%Straight Lines [id:da03821152777163217]
+\draw    (146.5,186.35) -- (146.5,111.25) ;
+\draw [shift={(146.5,109.25)}, rotate = 90] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da5041429204876925]
+\draw [fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (146.5,135.92) -- (281.34,135.92) ;
+%Straight Lines [id:da7337081160171617]
+\draw    (125.96,262.82) -- (337.29,262.82) ;
+\draw [shift={(339.29,262.82)}, rotate = 180] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-4.9) .. controls (6.95,-2.3) and (3.31,-0.67) .. (0,0) .. controls (3.31,0.67) and (6.95,2.3) .. (10.93,4.9)   ;
+%Straight Lines [id:da9530105436813524]
+\draw    (146.5,202.48) -- (146.5,290.48) ;
+\draw [shift={(146.5,292.48)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da9764973000435327]
+\draw  [dash pattern={on 4.5pt off 4.5pt}]  (146.5,47.65) -- (146.5,152.58) -- (146.5,321.4) ;
+%Straight Lines [id:da6366478619375696]
+\draw  [dash pattern={on 4.5pt off 4.5pt}]  (280.7,46.98) -- (280.7,320.73) ;
+%Straight Lines [id:da24788048138324836]
+\draw    (280.7,135.92) -- (280.7,178.25) ;
+%Straight Lines [id:da6326415102052558]
+\draw    (146.5,218.98) -- (280.7,262.82) ;
+
+% Text Node
+\draw (137.5,3.78) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (272.7,3.78) node [anchor=north west][inner sep=0.75pt]  [color={rgb, 255:red, 45; green, 9; blue, 228 }  ,opacity=1 ]  {$1$};
+% Text Node
+\draw (147.5,75.56) node [anchor=north west][inner sep=0.75pt]    {$R'_{1}$};
+% Text Node
+\draw (108.5,23.06) node [anchor=north west][inner sep=0.75pt]    {$R'_{2}$};
+% Text Node
+\draw    (334.7, 33.18) circle [x radius= 13.6, y radius= 13.6]   ;
+\draw (326.7,44.18) node [anchor=south west] [inner sep=0.75pt]    {$I$};
+% Text Node
+\draw (126.5,123.42) node [anchor=north west][inner sep=0.75pt]    {$1$};
+% Text Node
+\draw (126,100.58) node [anchor=north west][inner sep=0.75pt]    {$v$};
+% Text Node
+\draw (342.83,161.42) node [anchor=north west][inner sep=0.75pt]    {$x$};
+% Text Node
+\draw (203.17,146.75) node [anchor=north west][inner sep=0.75pt]    {$+$};
+% Text Node
+\draw (122.5,207.98) node [anchor=north west][inner sep=0.75pt]    {$-l$};
+% Text Node
+\draw (124.5,286.65) node [anchor=north west][inner sep=0.75pt]    {$m$};
+% Text Node
+\draw (342.83,245.98) node [anchor=north west][inner sep=0.75pt]    {$x$};
+% Text Node
+\draw (194.83,240.82) node [anchor=north west][inner sep=0.75pt]    {$-$};
+
+
+\end{tikzpicture}
+\columnbreak
+
+\textbf{\textcolor{red}{Shear $v$}} \\[2mm]
+For $0 \leq x \leq l$ : $v(x)= 1$ \\[2mm]
+\textbf{\textcolor{red}{Moment $m$}} \\[2mm]
+For $0 \leq x \leq l$ : $m(x)=x - l$ \\[2mm]
+Then we can determine $\Delta^{\prime}_B$ by using the formula (see \ref{subsec:beam form virtual work method})
+\[ \Delta^{\prime}_B = \int_0^l \dfrac{M m}{EI} dx\]
+Thus
+\begin{align*}
+ \Delta^{\prime}_B &= \int_0^l \dfrac{\left(-\dfrac{w}{2}x^2 + wlx - \dfrac{w}{2}l^2\right)(x-l)}{EI} dx \\
+ &= \boxed{\dfrac{wl^4}{8EI}} \tag{1} \label{eq(1)}
+\end{align*}
+\end{multicols}
+\textbf{$\square$ Determine $\Delta^{\prime \prime}_B$} \\[2mm]
+So we will study structure $(II)$. \\[2mm]
+\textbf{\textcolor{red}{Reaction Force}} \\[2mm]
+$\sum F_x = 0 : $
+\[R_2 = 0 \]
+$\sum F_y = 0 : $
+\[R_1 + R_B = 0 \Rightarrow R_1 = -R_B \]
+\textbf{\textcolor{red}{Shear Force $V$}} \\[2mm]
+For $0 \leq x \leq l$ : \[V(x) = R_1 = -R_B\] \\[2mm]
+\textbf{\textcolor{red}{Moment $M$}} \\[2mm]
+For $0 \leq x \leq l$ : \[M(x) = -R_B x + R_B l\]
+\begin{multicols}{2}
+\textbf{\textcolor{red}{Diagram}}
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+%uncomment if require: \path (0,647); %set diagram left start at 0, and has height of 647
+
+%Straight Lines [id:da9404346456207319]
+\draw    (157.5,57.42) -- (291.7,57.42) ;
+%Straight Lines [id:da5100610595240276]
+\draw    (157.5,48.42) -- (157.5,66.89) ;
+%Straight Lines [id:da6226836374431834]
+\draw    (157.5,48.42) -- (149.2,51.89) ;
+%Straight Lines [id:da757992965734158]
+\draw    (157.5,57.42) -- (149.2,60.89) ;
+%Straight Lines [id:da08273756013062894]
+\draw    (157.5,65.92) -- (149.2,69.39) ;
+%Shape: Circle [id:dp7977364835580047]
+\draw   (286.95,62.17) .. controls (286.95,59.55) and (289.08,57.42) .. (291.7,57.42) .. controls (294.32,57.42) and (296.45,59.55) .. (296.45,62.17) .. controls (296.45,64.79) and (294.32,66.92) .. (291.7,66.92) .. controls (289.08,66.92) and (286.95,64.79) .. (286.95,62.17) -- cycle ;
+%Straight Lines [id:da3128817151188077]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (157.5,57.42) -- (157.5,96.92) ;
+%Straight Lines [id:da36277686385006613]
+\draw    (161.86,79.63) -- (156.28,89.28) -- (154.36,92.6) ;
+%Straight Lines [id:da5919324353952989]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (157.5,103.5) -- (157.5,60.09) ;
+\draw [shift={(157.5,58.09)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da6337141429272314]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (157.5,58.09) -- (157.5,97.59) ;
+%Straight Lines [id:da3496768850994665]
+\draw [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ]   (113.33,58.09) -- (155.5,58.09) ;
+\draw [shift={(157.5,58.09)}, rotate = 180] [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Shape: Boxed Bezier Curve [id:dp999556955149745]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 255; green, 255; blue, 255 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (292.7,25.73) .. controls (218.19,64.58) and (164.62,57.49) .. (155.73,57.67) ;
+%Straight Lines [id:da4088646460947931]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ]   (292.7,28.1) -- (292.7,55.67) ;
+\draw [shift={(292.7,57.67)}, rotate = 270] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+\draw [shift={(292.7,26.1)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da6371900757472734]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (292.7,103.08) -- (292.7,59.67) ;
+\draw [shift={(292.7,57.67)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da4364136398381432]
+\draw    (124.87,149.5) -- (330.87,149.5) ;
+\draw [shift={(332.87,149.5)}, rotate = 180] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da3502019176296147]
+\draw    (157.5,194) -- (157.5,107.99) ;
+\draw [shift={(157.5,105.99)}, rotate = 90] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da039697198225499775]
+\draw    (157.5,176.1) -- (292.7,176.1) ;
+%Straight Lines [id:da6168087105261313]
+\draw    (292.7,149.5) -- (292.7,176.1) ;
+%Straight Lines [id:da046210414008296286]
+\draw    (124.87,256.91) -- (330.87,256.91) ;
+\draw [shift={(332.87,256.91)}, rotate = 180] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da16764641772969202]
+\draw    (157.5,211.98) -- (157.5,315.07) ;
+\draw [shift={(157.5,317.07)}, rotate = 270] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da9709487894986496]
+\draw    (157.5,290.57) -- (292.7,256.91) ;
+%Straight Lines [id:da8401514550080118]
+\draw  [dash pattern={on 4.5pt off 4.5pt}]  (292.7,57.33) -- (292.7,317.64) ;
+
+% Text Node
+\draw (150.5,34.62) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (284.7,34.62) node [anchor=north west][inner sep=0.75pt]    {$B$};
+% Text Node
+\draw (160.5,89.4) node [anchor=north west][inner sep=0.75pt]    {$R_{1}$};
+% Text Node
+\draw (121.5,36.9) node [anchor=north west][inner sep=0.75pt]    {$R_{2}$};
+% Text Node
+\draw (302.37,31.96) node [anchor=north west][inner sep=0.75pt]    {$\Delta^{\prime \prime}_{B}$};
+% Text Node
+\draw    (349.85, 40.82) circle [x radius= 13.9, y radius= 13.9]   ;
+\draw (349.85,40.82) node    {$II$};
+% Text Node
+\draw (302.5,71.15) node [anchor=north west][inner sep=0.75pt]    {$R_{B}$};
+% Text Node
+\draw (125.9,180.5) node [anchor=north west][inner sep=0.75pt]    {$-R_{B}$};
+% Text Node
+\draw (338.5,139.9) node [anchor=north west][inner sep=0.75pt]    {$x$};
+% Text Node
+\draw (137.5,102.67) node [anchor=north west][inner sep=0.75pt]    {$V$};
+% Text Node
+\draw (216.5,153.9) node [anchor=north west][inner sep=0.75pt]    {$-$};
+% Text Node
+\draw (129.9,279.91) node [anchor=north west][inner sep=0.75pt]    {$R_{B} l$};
+% Text Node
+\draw (338.5,247.31) node [anchor=north west][inner sep=0.75pt]    {$x$};
+% Text Node
+\draw (136.5,303.58) node [anchor=north west][inner sep=0.75pt]    {$M$};
+% Text Node
+\draw (201.5,260.81) node [anchor=north west][inner sep=0.75pt]    {$+$};
+
+
+\end{tikzpicture}
+\columnbreak
+
+Apply unit load at point $B$ .then
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+%uncomment if require: \path (0,385); %set diagram left start at 0, and has height of 385
+
+%Straight Lines [id:da8142889811332151]
+\draw  [dash pattern={on 4.5pt off 4.5pt}]  (312.7,68.15) -- (312.7,328.45) ;
+%Straight Lines [id:da9626691530685875]
+\draw    (177.5,68.24) -- (311.7,68.24) ;
+%Straight Lines [id:da5013621507538614]
+\draw    (177.5,59.24) -- (177.5,77.71) ;
+%Straight Lines [id:da34541788071033364]
+\draw    (177.5,59.24) -- (169.2,62.71) ;
+%Straight Lines [id:da28792086971764175]
+\draw    (177.5,68.24) -- (169.2,71.71) ;
+%Straight Lines [id:da9797563355141747]
+\draw    (177.5,76.74) -- (169.2,80.21) ;
+%Shape: Circle [id:dp7787765219150876]
+\draw   (306.95,72.99) .. controls (306.95,70.37) and (309.08,68.24) .. (311.7,68.24) .. controls (314.32,68.24) and (316.45,70.37) .. (316.45,72.99) .. controls (316.45,75.61) and (314.32,77.73) .. (311.7,77.73) .. controls (309.08,77.73) and (306.95,75.61) .. (306.95,72.99) -- cycle ;
+%Straight Lines [id:da22913057455416075]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (177.5,68.24) -- (177.5,107.74) ;
+%Straight Lines [id:da3078085014092531]
+\draw    (181.86,90.45) -- (176.28,100.1) -- (174.36,103.42) ;
+%Straight Lines [id:da12837333537846773]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (177.5,114.32) -- (177.5,70.91) ;
+\draw [shift={(177.5,68.91)}, rotate = 90] [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da12300445992838305]
+\draw [color={rgb, 255:red, 208; green, 2; blue, 27 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ] [dash pattern={on 4.5pt off 4.5pt}]  (177.5,68.91) -- (177.5,108.41) ;
+%Straight Lines [id:da11889673778145693]
+\draw [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ]   (133.33,68.91) -- (175.5,68.91) ;
+\draw [shift={(177.5,68.91)}, rotate = 180] [color={rgb, 255:red, 234; green, 16; blue, 16 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7278328980567478]
+\draw [color={rgb, 255:red, 18; green, 38; blue, 238 }  ,draw opacity=1 ][fill={rgb, 255:red, 208; green, 2; blue, 27 }  ,fill opacity=1 ]   (312.7,35.03) -- (312.7,66.15) ;
+\draw [shift={(312.7,68.15)}, rotate = 270] [color={rgb, 255:red, 18; green, 38; blue, 238 }  ,draw opacity=1 ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da8528065361970051]
+\draw    (144.87,160.32) -- (350.87,160.32) ;
+\draw [shift={(352.87,160.32)}, rotate = 180] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7744371771755584]
+\draw    (177.13,182.22) -- (177.49,118.81) ;
+\draw [shift={(177.5,116.81)}, rotate = 90.33] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da8289326614517147]
+\draw    (177.5,138.92) -- (312.7,138.92) ;
+%Straight Lines [id:da8755737939896635]
+\draw    (312.7,160.32) -- (312.7,186.92) ;
+%Straight Lines [id:da2707745760577982]
+\draw    (144.87,226.73) -- (350.87,226.73) ;
+\draw [shift={(352.87,226.73)}, rotate = 180] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da5362520608540793]
+\draw    (177.13,190.22) -- (176.82,278.67) ;
+\draw [shift={(176.81,280.67)}, rotate = 270.2] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da5408955404974249]
+\draw    (177.1,200.39) -- (312.7,226.73) ;
+
+% Text Node
+\draw (170.5,45.43) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (304.7,45.43) node [anchor=north west][inner sep=0.75pt]    {$B$};
+% Text Node
+\draw (180.5,100.22) node [anchor=north west][inner sep=0.75pt]    {$R'_{1}$};
+% Text Node
+\draw (141.5,47.72) node [anchor=north west][inner sep=0.75pt]    {$R^{\prime}_{2}$};
+% Text Node
+\draw    (369.85, 51.64) circle [x radius= 13.9, y radius= 13.9]   ;
+\draw (369.85,51.64) node    {$II$};
+% Text Node
+\draw (160.1,130.52) node [anchor=north west][inner sep=0.75pt]    {$1$};
+% Text Node
+\draw (358.5,150.72) node [anchor=north west][inner sep=0.75pt]    {$x$};
+% Text Node
+\draw (161.5,113.49) node [anchor=north west][inner sep=0.75pt]    {$v$};
+% Text Node
+\draw (236.5,140.72) node [anchor=north west][inner sep=0.75pt]    {$+$};
+% Text Node
+\draw (152.9,195.13) node [anchor=north west][inner sep=0.75pt]    {$-l$};
+% Text Node
+\draw (358.5,258.13) node [anchor=north west][inner sep=0.75pt]    {$x$};
+% Text Node
+\draw (156.5,273.4) node [anchor=north west][inner sep=0.75pt]    {$m$};
+% Text Node
+\draw (222.5,212.63) node [anchor=north west][inner sep=0.75pt]    {$-$};
+% Text Node
+\draw (307.5,15.43) node [anchor=north west][inner sep=0.75pt]    {$1$};
+
+
+\end{tikzpicture}
+\end{multicols}
+\textbf{\textcolor{red}{Shear $v$}} \\[2mm]
+For $0 \leq x \leq l$ : $v(x)= 1$ \\[2mm]
+\textbf{\textcolor{red}{Moment $m$}} \\[2mm]
+For $0 \leq x \leq l$ : $m(x)=x - l$ \\[2mm]
+
+Then we can determine $\Delta^{\prime \prime}_B$.
+\begin{align*}
+\Delta^{\prime \prime}_B &= \int_0^l \dfrac{M m}{EI} dx = \int_0^l \dfrac{(-R_B x + R_B l)(x-l)}{EI} dx \\
+& = \boxed{-\dfrac{R_B l^3}{3 EI}} \tag{2} \label{eq(2)}
+\end{align*}
+Thus, we can determine $R_B$. by (\ref{eq(1)}) and (\ref{eq(2)}).
+\begin{align*}
+\Delta_B = \Delta^{\prime}_B + \Delta^{\prime \prime}_B = 0 \Rightarrow \color{red}{\boxed{R_B = \dfrac{3}{8} wl}}
+\end{align*}
+\end{solution}
